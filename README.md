@@ -124,3 +124,7 @@ Validação: `python manage.py test arena.test_raffle --settings=config.settings
 
 API: GET /api/raffle/, POST /api/raffle/import/ (multipart, file),
 POST /api/raffle/draw/ (JSON, request_id UUID).
+
+---
+
+Desenvolvido com dedicação por Jackson Ricardo.
